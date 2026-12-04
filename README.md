@@ -17,7 +17,7 @@
 
 ## Install
 
-Download `we-ball.apk` from the [latest release](https://github.com/isg32/we_ball_releases/releases/latest) and open it on an arm64 Android phone (Android 7 or newer). Android asks you to allow installs from the app you opened it with.
+Download `we-ball.apk` from the [latest release](https://github.com/isg32/we_ball_releases/releases/latest) and open it on an arm64 Android phone (Android 9 or newer). Android asks you to allow installs from the app you opened it with.
 
 After that the game updates itself: it checks from the lobby, or use **Settings → Check for updates**. This repository holds releases only; the source code is not published.
 
