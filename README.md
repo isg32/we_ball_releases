@@ -2,7 +2,7 @@
 
 <img src="docs/wordmark.png" alt="We Ball" width="220">
 
-**3D anime street skating in a cel-shaded, Tokyo-flavoured open world, with 108 mysteries hidden in it.**
+**3D anime street skating in a cel-shaded, Tokyo-flavoured open world, with 108 pastas hidden in it.**
 
 ![Godot](https://img.shields.io/badge/Godot-4.7.2-478cbf?style=flat-square&logo=godotengine&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Android%20arm64-3ddc84?style=flat-square&logo=android&logoColor=white)
@@ -29,7 +29,7 @@ Skate around two cities, chain tricks into combos, tag walls with your own graff
 
 - **Two maps:** Harbor Deck and Skateboard City, linked by a subway with its own station and ride cutscene.
 - **Skating:** ollies, flips, grabs, somersaults, manuals, grinds, vert airs on pipes and a combo multiplier.
-- **108 mysteries** hidden around the world, tracked in your profile.
+- **108 pastas** hidden around the world, tracked in your profile.
 - **14 skaters**, each with an intro, a voice and their own proportions.
 - **Customisation:** cap, beanie, headphones, shades, backpack and chain, fitted to each head and body; six decks, including one painted with your tag.
 - **Graffiti studio:** draw a tag, then spray it on walls.
