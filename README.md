@@ -5,7 +5,7 @@
 **3D anime street skating in a cel-shaded, Tokyo-flavoured open world, with 108 pastas hidden in it.**
 
 ![Godot](https://img.shields.io/badge/Godot-4.7.2-478cbf?style=flat-square&logo=godotengine&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-Android%20arm64-3ddc84?style=flat-square&logo=android&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Android%20%C2%B7%20Linux-3ddc84?style=flat-square&logo=android&logoColor=white)
 ![Renderer](https://img.shields.io/badge/renderer-mobile-555555?style=flat-square)
 ![Status](https://img.shields.io/badge/status-in%20development-e0522b?style=flat-square)
 
@@ -37,6 +37,16 @@ Skate around two cities, chain tricks into combos, tag walls with your own graff
 - **Street life:** walking passers-by with chatter.
 - **Bedroom lobby:** swipe to look at your skater from the side.
 - **Over-the-air updates** from GitHub releases.
+
+## Play on Linux
+
+Download `WeBall-x86_64.AppImage` from the releases, make it executable and run it. It needs Vulkan graphics.
+
+```bash
+chmod +x WeBall-x86_64.AppImage && ./WeBall-x86_64.AppImage
+```
+
+`WASD` or arrows to skate, `Space` ollie, `J` kickflip, `L` heelflip, `I` grab, `K` manual or shove-it, drag the mouse to look around, `Esc` to pause. A gamepad works too: A B X Y, right stick to look, Start to pause.
 
 ## Controls
 
