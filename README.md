@@ -5,7 +5,7 @@
 **3D anime street skating in a cel-shaded, Tokyo-flavoured open world, with 108 pastas hidden in it.**
 
 ![Godot](https://img.shields.io/badge/Godot-4.7.2-478cbf?style=flat-square&logo=godotengine&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-Android%20%C2%B7%20Linux-3ddc84?style=flat-square&logo=android&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Android%20%C2%B7%20Linux%20%C2%B7%20Windows-3ddc84?style=flat-square&logo=android&logoColor=white)
 ![Renderer](https://img.shields.io/badge/renderer-mobile-555555?style=flat-square)
 ![Status](https://img.shields.io/badge/status-in%20development-e0522b?style=flat-square)
 
@@ -47,6 +47,10 @@ chmod +x WeBall-x86_64.AppImage && ./WeBall-x86_64.AppImage
 ```
 
 `WASD` or arrows to skate, `Space` ollie, `J` kickflip, `L` heelflip, `I` grab, `K` manual or shove-it, drag the mouse to look around, `Esc` to pause. A gamepad works too: A B X Y, right stick to look, Start to pause.
+
+## Play on Windows
+
+Download `WeBall-windows-x86_64.exe` from the releases and run it. It isn't code signed yet, so SmartScreen warns the first time: choose **More info → Run anyway**. It needs Vulkan or Direct3D 12 graphics. Controls are the same as on Linux.
 
 ## Controls
 
