@@ -40,21 +40,33 @@ Skate around two cities, chain tricks into combos, tag walls with your own graff
 
 ## Controls
 
-Left thumb is a floating stick; right thumb does tricks.
+Left thumb is a floating stick: up pushes, left and right steer, down brakes, and letting go coasts to a stop.
+
+The right side has two schemes, chosen in **Settings → Controls**.
+
+**A B X Y (default)**
+
+| Button | On the ground | In the air |
+| --- | --- | --- |
+| A | Ollie | |
+| X | Ollie + Kickflip | Kickflip |
+| B | Ollie + Heelflip | Heelflip |
+| Y | Ollie | Method Grab |
+| X + B together | Manual (when rolling) | Shove-it |
+| Y, Y | | Backflip |
+| X+B, X+B | | Frontflip |
+
+Drag anywhere else on the right to look around, including from the front. Double tap to look ahead again.
+
+**Swipe (original)**
 
 | Input | On the ground | In the air |
 | --- | --- | --- |
-| Stick up | Push | |
-| Stick left / right | Steer | |
-| Stick down | Brake | |
-| Stick released | Roll to a stop | |
 | Tap | Ollie | |
 | Swipe up | Ollie | Method Grab |
-| Swipe left | Ollie + Kickflip | Kickflip |
-| Swipe right | Ollie + Heelflip | Heelflip |
+| Swipe left / right | Ollie + Kickflip / Heelflip | Kickflip / Heelflip |
 | Swipe down | Manual (when rolling) | Shove-it |
-| Swipe up twice | | Backflip |
-| Swipe down twice | | Frontflip |
+| Swipe up or down twice | | Backflip / Frontflip |
 
 Running into a wall stops you; a glancing touch slides along it.
 
