@@ -28,6 +28,8 @@ Skate around two cities, chain tricks into combos, tag walls with your own graff
 ## Features
 
 - **Skateboard City:** a hillside neon city with two raised wheel plazas joined by truck bridges, a walk-in crew hideout, a fish market, a beach and 24 kinds of building.
+- **Metro:** ride the elevated train between stops, or take it to the other city.
+- **A bigger Backrooms:** and something in there that follows you once it has seen you.
 - **Two maps:** Harbor Deck and Skateboard City, linked by a subway with its own station and ride cutscene.
 - **Skating:** ollies, flips, grabs, somersaults, manuals, grinds, vert airs on pipes and a combo multiplier.
 - **108 pastas** hidden around the world, tracked in your profile.
@@ -47,7 +49,7 @@ Download `WeBall-x86_64.AppImage` from the releases, make it executable and run 
 chmod +x WeBall-x86_64.AppImage && ./WeBall-x86_64.AppImage
 ```
 
-On a computer there are no on-screen controls: move the mouse to look round (`C` or right click looks ahead), `WASD` or arrows to skate, hold `S` to step back, `B` to brake, `Space` ollie, `J` kickflip, `L` heelflip, `I` grab, `K` manual or shove-it, `Esc` to pause. Prompts show `F` to spray, `E` to climb and `Q` to smoke. A gamepad works too: A B X Y, left trigger to brake, right stick to look, Start to pause.
+On a computer there are no on-screen controls: move the mouse to look round (`C` or right click looks ahead), `WASD` or arrows to skate, hold `S` to step back, `B` to brake, `Space` ollie, `J` kickflip, `L` heelflip, `I` grab, `K` manual or shove-it, `Esc` to pause. Prompts show `F` to spray, `E` to climb, `Q` to smoke and `R` to ride the metro. A gamepad works too: A B X Y, left trigger to brake, right stick to look, Start to pause.
 
 ## Play on Windows
 
